@@ -9,10 +9,10 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (610 tweets total):
-  #relationships  260
+Category counts (613 tweets total):
+  #relationships  262
   #growth         183
-  #wisdom         89
+  #wisdom         90
   #beauty         47
   #misc           31
 
@@ -628,3 +628,6 @@ If you want money to matter less, you have to make more things money can’t buy
 Romance has fled the world. People possess devotion only for their phones. They never pine for someone else or wait in delicious agony. / Feeling requires space to develop, and there is no void that is not filled with the foam of stimulation. / The true connoisseur values his hunger and his appetite. The true connoisseur hones the edge of his appetites before allowing himself to satisfy them. / Satisfaction is the end of desire. Yet we live for satisfaction and fulfillment, rather than for desire. But to live for desire raises the heat of life to a fever. I seek the sickness of desire. #beauty (@sivori)
 im so excited to drink coffee tmrw morning #beauty (@fawnange)
 your job as a software engineer in 2026 is to scroll twitter for useful things to send to your agent #misc (@RhysSullivan)
+Dancing is one of the best cases of "we got rid of the rules because they were too stifling" and now kids feel twice as awkward at dances because they have to use their own judgment about how to move their bodies instead of everyone just doing the same thing [QT'ing a dad whose boys, 12 and 10, are disgusted by a barn dance: "they need to dance with girls"] #wisdom (@theemmacasey)
+there's a lot of very annoying moralizing that comes from people not owning what they want. like it's totally acceptable to say, "I want to be in a relationship where my boyfriend never hangs out with another girl alone." It is markedly less healthy to say "You, my boyfriend, should never hang out with another girl because it would make me feel so bad and you should be committed to never making me feel bad and if you do you're a bad person." most people would prefer to resort to the latter #relationships (@noampomsky)
+The truest, deepest form of love is only experienced when you're willing to change. When you're willing to give up your vices, your defensiveness. When you can let down the walls you built to protect yourself. Anything before that is selfishness, because you're unwilling to surrender your pride and ego. After I married my husband I realized how broken my understanding of love was in the past, and I regretted all the hurt that I caused because of it. You have to ask if you're willing to let your understanding of love be corrected, even if it means changing your entire worldview. [QT'ing teachrobotslove: "You are going to learn how to love him"] #relationships (@tishray)
