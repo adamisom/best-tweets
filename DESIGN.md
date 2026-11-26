@@ -108,6 +108,21 @@ With the similarity cutoff (decision 12), all 6 off-topic questions are declined
 
 The judge is Claude, following eval/rag-judge-rubric.md, with the runs labeled A to J so the judge could not tell which model wrote them. Run files are in eval/rag-runs/ and verdicts in eval/rag-verdicts/; node eval/rag-score.mjs prints the table, and --split dev or --split test prints one half.
 
+## Paused 11/25: where to pick up
+
+Adam paused this project on 11/25 while he signs with Capital One. Everything above is committed on branch rag (local only, never pushed). rag is behind main by the tweets added since 11/1, so the first step on resuming is to merge main into rag and run `npm run embed`.
+
+Next steps, in order:
+
+1. Adam spot-checks the judge: run `node eval/serve.mjs`, open http://127.0.0.1:8765/eval/rag-check.html in Chrome, mark the 25 units, download rag-adam.json into eval/, then run `node eval/rag-agree.mjs --show`.
+2. Sealed holdout eval, agreed on 11/3 and not started. The 36 questions above were all used to choose the configuration, so 68% supported and 6 of 6 declined are validation numbers, not evidence about new questions. The plan:
+   - Freeze the commit and the rag-config.js settings first, after the merge and re-embed.
+   - A fresh subagent writes about 20 answerable questions from a topic list, without reading the tweets, and a separate pass confirms a tweet answers each. Another writes about 10 near-topic questions in the tweets' own vocabulary that no tweet answers, likely to pass the 0.33 cutoff.
+   - Keep the set sealed in a gitignored eval/sealed/ (origin is public). generate.html needs a questions-file parameter, output to eval/sealed/, and no on-page log for sealed runs. rag-score.mjs needs near-topic handling and wrong declines split by cutoff and by model, printing aggregates only.
+   - Run once, report counts (e.g., 3 of 10) beside the tuned numbers, then open the set, read the failures, and write it up here and in SEARCH.md even if the numbers drop. The set is single-use: any tuning after opening it needs a new sealed set.
+3. Try the Ask button in Chrome and on a phone.
+4. Publish: merge rag into main and push (Adam's go-ahead). Then share SEARCH.md on tpot.
+
 ## Open questions
 
 - Whether a different way of labeling tweets would stop the models from using [1], [2], [3] as list numbers, e.g., letters instead of numbers. Prompt wording didn't fix it (decision 11).
