@@ -9,10 +9,10 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (614 tweets total):
-  #relationships  262
-  #growth         183
-  #wisdom         91
+Category counts (620 tweets total):
+  #relationships  263
+  #growth         186
+  #wisdom         93
   #beauty         47
   #misc           31
 
@@ -632,3 +632,9 @@ Dancing is one of the best cases of "we got rid of the rules because they were t
 there's a lot of very annoying moralizing that comes from people not owning what they want. like it's totally acceptable to say, "I want to be in a relationship where my boyfriend never hangs out with another girl alone." It is markedly less healthy to say "You, my boyfriend, should never hang out with another girl because it would make me feel so bad and you should be committed to never making me feel bad and if you do you're a bad person." most people would prefer to resort to the latter #relationships (@noampomsky)
 The truest, deepest form of love is only experienced when you're willing to change. When you're willing to give up your vices, your defensiveness. When you can let down the walls you built to protect yourself. Anything before that is selfishness, because you're unwilling to surrender your pride and ego. After I married my husband I realized how broken my understanding of love was in the past, and I regretted all the hurt that I caused because of it. You have to ask if you're willing to let your understanding of love be corrected, even if it means changing your entire worldview. [QT'ing teachrobotslove: "You are going to learn how to love him"] #relationships (@tishray)
 central to "slop" - it's easier than ever to make things without intent or without desire and a sense of urgency / this is why a lot of AI writing is clocked as obvious, you can feel the lack of internal motive #wisdom (@simonsarris)
+The tragedy of passive consumption is not just lost time. It is also the gradual erosion of your appetite for more difficult, and more fulfilling, things #growth (@justinskycak)
+There is clean ambition and dirty ambition. / Clean ambition is grounded in clarity around your values and secure confidence in your ability. / Dirty ambition is grounded in desperation for certain outcomes and insecurity about your worth without them. #wisdom (@TVachaW)
+Over the last 15 years, my life would be much better if I used this website 90% less, and much worse if I'd used it 100% less [QT'ing nabeelqu: X is a hazardous epistemic environment for ~95% of issues but there is an important ~5% of issues on which it unfortunately still puts you far ahead of the curve.] #wisdom (@jacksondahl)
+this applies to life in general btw [QT'ing Dan Jimenez: his 7-year-old changed her bike-lock combo, so he's trying all 10,000 during zoom calls and is at 2,300; reply: "You probably already passed it but just didn't pull hard enough"] #growth (@notsky)
+in the end the only real thing of value in most of your life is a one on one convo with ppl. it’s basically where every form of magic lies. / everything else is a means to this for me [...] writing, tweeting, publishing, building, etc are all ways of increasing the prob of finding yourself in an incredible fun convo with someone [...] ppl who can hold a convo with curiosity, elegance, grace, & poise are a pleasure but also extremely rare. they are a privilege to know & to be known by [...] everything we do in public is ultimately in pursuit of something deeply private which is a meaningful exchange between two minds alone. #relationships (@signulll)
+Most people dramatically underestimate what they're capable of over 5-10 years. Not because everyone is secretly a genius, but because very few people experience sustained, high-quality skill accumulation #growth (@justinskycak)
