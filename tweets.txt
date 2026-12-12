@@ -9,10 +9,10 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (625 tweets total):
+Category counts (626 tweets total):
   #relationships  265
   #growth         188
-  #wisdom         94
+  #wisdom         95
   #beauty         47
   #misc           31
 
@@ -643,3 +643,4 @@ the act of not reading— of buying books, of scrolling, of opening tabs, of sav
 You can change someone's life significantly, for the better, forever, just by asking the right question. [QT of: People unfortunately have to be left alone to make and live with their mistakes.] #relationships (@simonsarris)
 the problem with communities of people who are looking for something is that some of them succeed and over time as the pond dries up, what cannot evaporate away becomes concentrated and the community becomes a brine pool of the lost #wisdom (@shinboson)
 Not much beats intentional time with people who excite you, grow you, raise your standards, help you become more of the person you want to be #relationships (@nopranablem)
+A sign you're on the right track is when you start to feel grossed out by the personal biases embedded in other people's advice / It's like taking a sip of someone else's water. You can appreciate the water itself while still being slightly disgusted by the traces of their saliva #wisdom (@platulia)
