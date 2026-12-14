@@ -1,6 +1,6 @@
 # Claude — Maintenance Instructions
 
-Static site of curated tweets, served from `index.html` via GitHub Pages (main branch root, no workflow file). Push → live in ~1 min.
+Static site of curated tweets, served from `index.html` via GitHub Pages (main branch root, no workflow file). Once Adam pushes, it is live in ~1 min.
 
 ## Adding tweets
 
@@ -28,5 +28,5 @@ For every tweet added, do **all five**:
 ## Other
 
 - Title in `<head>` says `~500 Curated Tweets` — leave alone (approximate).
-- Single clean commit per batch. Push to `origin main`.
+- Single clean commit per batch. Never push: Adam reviews the commit and pushes it himself.
 - Hard-refresh (Cmd+Shift+R) after deploy to bust cache.

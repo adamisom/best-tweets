@@ -9,9 +9,9 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (626 tweets total):
+Category counts (630 tweets total):
   #relationships  265
-  #growth         188
+  #growth         192
   #wisdom         95
   #beauty         47
   #misc           31
@@ -644,3 +644,7 @@ You can change someone's life significantly, for the better, forever, just by as
 the problem with communities of people who are looking for something is that some of them succeed and over time as the pond dries up, what cannot evaporate away becomes concentrated and the community becomes a brine pool of the lost #wisdom (@shinboson)
 Not much beats intentional time with people who excite you, grow you, raise your standards, help you become more of the person you want to be #relationships (@nopranablem)
 A sign you're on the right track is when you start to feel grossed out by the personal biases embedded in other people's advice / It's like taking a sip of someone else's water. You can appreciate the water itself while still being slightly disgusted by the traces of their saliva #wisdom (@platulia)
+when i look back, it's clear that a few periods of obsession (~100 days) dramatically shifted the trajectory of my life [QT of rue yi: "Anything you want you could probably grind it out in like 100 days"] #growth (@theJayAlto)
+Nothing sexier than feeling like you’re on a mission #growth (@seashell_luvr)
+The most under-theorized, under-practiced part of human agency is cultivating desire. Naming and relishing what you love in projects, products, people, places; finding inspiration; pouring your heart out. This is the soul of agency; the part no one can ever fully automate. #growth (@Gena_I_Gorlin)
+Btw, I've never reached farther than 80 using this approach. [QT of himself: Found that if I'm bad at something and want to get good at it (coding, writing, working out) it helps to start at 100 and count backwards. I expect to have 100 bad attempts. So the first attempt is 100, the second is 99, the third is 98. Seems to rewire my expectations, reduce frustration and allow me to practice in peace.] #growth (@finereli)
