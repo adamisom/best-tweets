@@ -9,11 +9,11 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (632 tweets total):
+Category counts (635 tweets total):
   #relationships  266
-  #growth         192
-  #wisdom         96
-  #beauty         47
+  #growth         193
+  #wisdom         97
+  #beauty         48
   #misc           31
 
 ----------------------------------------------------------------------
@@ -650,3 +650,6 @@ The most under-theorized, under-practiced part of human agency is cultivating de
 Btw, I've never reached farther than 80 using this approach. [QT of himself: Found that if I'm bad at something and want to get good at it (coding, writing, working out) it helps to start at 100 and count backwards. I expect to have 100 bad attempts. So the first attempt is 100, the second is 99, the third is 98. Seems to rewire my expectations, reduce frustration and allow me to practice in peace.] #growth (@finereli)
 I think part of the problem is that "asking a girl out" has become an implied immediate sexual proproposition when historically it could have been a much lower stakes situation. #relationships (@Rudy_Frog)
 Other people spend about as much time thinking about your lifestyle and accomplishments as you spend thinking about their lifestyle and accomplishments. Which is to say, not much time at all. / The things we do to impress others rarely impress them for longer than five minutes. But the things we do to provide value for others can last a lifetime. #wisdom (@JamesClear)
+The curse of discipline is that every day looks the same. The curse of indiscipline is that every year does. #wisdom (@MohapatraHemant)
+simon sarris’s life [...] what’s enviable is his ability to romanticize it. / what would mine look like if i knew how to make its virtues clear to others, what it’s like to love through my eyes [QT of Simon Sarris: big camera wrapped] #beauty (@nvpkp)
+Spending 1 hour per day on brainrot is insane. That's about 6% of your waking day. About 5 years of your waking life. #growth (@justinskycak)
