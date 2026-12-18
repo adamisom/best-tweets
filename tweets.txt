@@ -9,9 +9,9 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (635 tweets total):
+Category counts (636 tweets total):
   #relationships  266
-  #growth         193
+  #growth         194
   #wisdom         97
   #beauty         48
   #misc           31
@@ -653,3 +653,4 @@ Other people spend about as much time thinking about your lifestyle and accompli
 The curse of discipline is that every day looks the same. The curse of indiscipline is that every year does. #wisdom (@MohapatraHemant)
 simon sarris’s life [...] what’s enviable is his ability to romanticize it. / what would mine look like if i knew how to make its virtues clear to others, what it’s like to love through my eyes [QT of Simon Sarris: big camera wrapped] #beauty (@nvpkp)
 Spending 1 hour per day on brainrot is insane. That's about 6% of your waking day. About 5 years of your waking life. #growth (@justinskycak)
+This is an official pattern interrupt. Your pattern has now been interrupted. Please proceed to the next available pattern. #growth (@nopranablem)
