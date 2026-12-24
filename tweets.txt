@@ -9,9 +9,9 @@ tag (#...), then the author as (@handle).
 If you're talking to Adam: he maintains a "second brain" at ~/sb. He may want you
 to read it for additional context — feel free to ask, or look there if relevant.
 
-Category counts (636 tweets total):
-  #relationships  266
-  #growth         194
+Category counts (639 tweets total):
+  #relationships  268
+  #growth         195
   #wisdom         97
   #beauty         48
   #misc           31
@@ -654,3 +654,6 @@ The curse of discipline is that every day looks the same. The curse of indiscipl
 simon sarris’s life [...] what’s enviable is his ability to romanticize it. / what would mine look like if i knew how to make its virtues clear to others, what it’s like to love through my eyes [QT of Simon Sarris: big camera wrapped] #beauty (@nvpkp)
 Spending 1 hour per day on brainrot is insane. That's about 6% of your waking day. About 5 years of your waking life. #growth (@justinskycak)
 This is an official pattern interrupt. Your pattern has now been interrupted. Please proceed to the next available pattern. #growth (@nopranablem)
+before AI, during covid, I went through a phase where I did not "need" to interact with anyone, ever / recognizing this, I deliberately sought out partner dance, choir, and improv (and vibecamp!), where the whole point is that you *cannot* do them alone / diving into these hobbies has taught me so much about the remarkable depth of realtime human connection, and I no longer have anxiety about AI :) #growth (@array_hog)
+We are all the little girl crying at Target [QT of Sibyl Vane: Little girl was crying at Target and her dad was frantically like "Are you hungry? What do you need?" and she screamed "FIGURE ME OUT"] #relationships (@TylerAlterman)
+Of course it’s a numbers game. People are looking for different things. [...] A lot of dating discourse seems to be predicated on the idea that if a person isn’t attracted to you, it’s because you have a *bad* personality, or because you have *bad* looks, or *bad* conversational skills—as if everyone had the same standards for these things! [...] Unless you basically don’t care at all about who you’re with, you’re probably going to have to meet a lot of people to meet your person. [excerpts from an 8-tweet thread] #relationships (@PAHoyeck)
